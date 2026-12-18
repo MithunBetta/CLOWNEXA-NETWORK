@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLOWNEXA NETWORK - Super Fast Data</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Outfit',Arial}
+body{background:#05060f;color:#fff;overflow-x:hidden}
+#loader{position:fixed;inset:0;background:#05060f;z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;animation:hideLoader .5s ease 2.2s forwards}
+#loader h1{font-size:38px;font-weight:900;animation:pop .8s ease;text-align:center;line-height:1.1}
+#loader h1 span:first-child{color:#008cff;text-shadow:0 0 25px #008cff}
+#loader h1 span:last-child{color:#fff}
+#loader p{margin-top:8px;opacity:.6;font-size:13px;letter-spacing:4px}
+.bar{width:180px;height:4px;background:#1a1a1a;border-radius:10px;margin-top:18px;overflow:hidden}
+.bar div{height:100%;width:0%;background:linear-gradient(90deg,#008cff,#00e5ff);animation:load 2s ease forwards}
+@keyframes load{to{width:100%}}
+@keyframes pop{from{transform:scale(.8);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes hideLoader{to{opacity:0;visibility:hidden}}
+.header{text-align:center;padding:40px 20px 10px}
+.logo{font-size:36px;font-weight:900;line-height:1.1}
+.logo .blue{color:#008cff;text-shadow:0 0 30px #008cff}
+.logo .white{color:#fff}
+.badge{display:inline-block;margin-top:12px;background:#008cff22;border:1px solid #008cff66;color:#7cc8ff;padding:6px 14px;border-radius:20px;font-size:12px}
+.header p{margin-top:14px;opacity:.75;font-size:14px;line-height:1.6}
+.wrap{padding:18px;max-width:500px;margin:0 auto}
+.card{background:linear-gradient(180deg,#141626,#0f1120);border:1px solid #262a45;border-radius:20px;padding:20px;margin-bottom:14px;position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.card.hot{border:1px solid #008cff;box-shadow:0 0 30px #008cff33}
+.tag{position:absolute;top:-11px;right:16px;background:#ff3b30;color:#fff;font-size:11px;padding:4px 10px;border-radius:20px;font-weight:700}
+.gb{font-size:26px;font-weight:900}
+.gb small{display:block;font-size:12px;opacity:.6;font-weight:400}
+.price{font-size:24px;font-weight:900;color:#00ff88;white-space:nowrap}
+.btn{display:block;text-align:center;background:#25D366;color:#fff;padding:13px;border-radius:14px;text-decoration:none;font-weight:800;font-size:15px;margin-top:12px}
+.btn-blue{background:linear-gradient(90deg,#008cff,#00e5ff)}
+.btn-dark{background:#1e2238;border:1px
